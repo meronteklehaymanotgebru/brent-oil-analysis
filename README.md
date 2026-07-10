@@ -142,8 +142,10 @@ The React dashboard provides:
 | Backend API | Flask, flask-cors |
 | Frontend dashboard | React, Recharts, Axios |
 | CI/CD | GitHub Actions (flake8 + pytest) |
-<img width="1235" height="938" alt="Screenshot from 2026-07-10 18-59-34" src="https://github.com/user-attachments/assets/b81a64d5-e8d0-44d6-9573-251eae71a588" />
+
 <img width="1235" height="965" alt="Screenshot from 2026-07-10 18-59-26" src="https://github.com/user-attachments/assets/0a2c1a38-f0a3-46fa-8b5e-d7b436dbbbef" />
+<img width="1235" height="938" alt="Screenshot from 2026-07-10 18-59-34" src="https://github.com/user-attachments/assets/b81a64d5-e8d0-44d6-9573-251eae71a588" />
+
 
 ---
 
