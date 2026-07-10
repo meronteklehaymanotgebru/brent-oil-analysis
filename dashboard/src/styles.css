@@ -1,0 +1,129 @@
+/* Overall layout */
+.dashboard {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  color: #1a237e;
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  color: #546e7a;
+  font-size: 1.1rem;
+}
+
+/* KPI Cards */
+.kpi-row {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.kpi-card {
+  flex: 1;
+  min-width: 200px;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.kpi-card h3 {
+  margin-top: 0;
+  color: #37474f;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.kpi-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1a237e;
+  margin: 0.5rem 0;
+}
+
+.kpi-card span {
+  color: #78909c;
+  font-size: 0.9rem;
+}
+
+/* Filter Bar */
+.filter-bar {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.filter-bar label {
+  font-weight: 600;
+  color: #455a64;
+}
+
+.filter-bar input[type="date"] {
+  padding: 0.5rem;
+  border: 1px solid #cfd8dc;
+  border-radius: 4px;
+}
+
+/* Chart container */
+.chart-container {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+.loading {
+  text-align: center;
+  color: #90a4ae;
+  font-style: italic;
+}
+
+/* Events section */
+.events-section {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.events-section h2 {
+  margin-top: 0;
+  color: #1a237e;
+}
+
+.event-list {
+  list-style: none;
+  padding: 0;
+}
+
+.event-list li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #eceff1;
+  color: #455a64;
+}
+
+.event-list li strong {
+  color: #1a237e;
+  margin-right: 0.5rem;
+}
